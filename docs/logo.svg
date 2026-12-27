@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Wireless smart plug</title>
+  <rect x="1" y="1" width="126" height="126" rx="28" fill="#142540" stroke="#355577" stroke-width="2"/>
+  <path d="M34 30a45 45 0 0 1 60 0M46 40a27 27 0 0 1 36 0" fill="none" stroke="#42e8d1" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="48" r="5" fill="#42e8d1"/>
+  <g fill="#f6fbff">
+    <rect x="39" y="49" width="10" height="19" rx="5"/>
+    <rect x="79" y="49" width="10" height="19" rx="5"/>
+    <path d="M37 62h54a5 5 0 0 1 5 5v5a28 28 0 0 1-25 28v8a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4v-8a28 28 0 0 1-25-28v-5a5 5 0 0 1 5-5Z"/>
+  </g>
+  <path d="M66 68 52 84h10l-3 12 17-18H66l4-10Z" fill="#142540"/>
+</svg>

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Firmware binaries, compressed images, dumps, and build artifacts
+*.bin
+*.img
+*.uf2
+*.xz
+*.elf
+*.o
+.esphome/
+firmware-build/host_check_ug
+firmware-build/xz_tool_official
+
+# Secrets, device keys, and dumps (never commit)
+*local_key*
+*secret*
+!esphome/secrets.yaml.example
+*key.txt
+*uuid*.txt
+smartlife*
+*dump*.json
+*devices*.json
+*.log
+ap-results.json
+ap-v4-info.json
+.env
+.DS_Store

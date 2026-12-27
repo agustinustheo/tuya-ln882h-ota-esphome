@@ -1,0 +1,21 @@
+name: docs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  vale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint documentation with Vale
+        uses: errata-ai/vale-action@v2
+        with:
+          files: '["README.md", "docs"]'
+          vale_flags: "--config=.github/vale/.vale.ini"
+          fail_on_error: true
